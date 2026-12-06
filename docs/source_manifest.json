@@ -1,0 +1,8 @@
+[
+  {
+    "source_relative_path": "research/tick_integrity.py",
+    "original_sha256": "0B18BD5E97AE81CCE00438F9DD541D082C3707B8ECE4799747559D6C4D96C2D6",
+    "published_path": "archive/tick_integrity.py",
+    "note": "Sanitized research source; archived scripts need original private layout and dependencies."
+  }
+]
